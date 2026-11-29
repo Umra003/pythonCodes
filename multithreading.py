@@ -52,11 +52,47 @@ def task3():
 t1=threading.Thread(target=task1) #t1,t2,t3 are thread objects created using the threading.
 t2=threading.Thread(target=task2)
 t3=threading.Thread(target=task3)  #threading.Thread creates a new thread.target specifies which function the thread should execute.
-t1.start()
+t1.start() #start() method initiates the thread's execution.
 t2.start()
 t3.start()
-t1.join()
+t1.join() #join() method waits for the thread to complete before moving on to the next line of code.
 t2.join()
 t3.join()
 # Total time = Approximately 2 seconds (rather than 6 seconds).The tasks don't have to wait for one another to finish.
+#start() creates and starts a separate thread of execution. You should not call start() twice on the same thread object.
+
+
+import threading
+import time
+
+def download_file(file_name):
+
+    print(file_name, "download started")
+
+    time.sleep(3)
+
+    print(file_name, "download completed")
+
+
+t1 = threading.Thread(target=download_file, args=("Photo",))#passing arguments to the target function using args parameter. The args parameter takes a "tuple" of arguments to be passed to the target function.
+t2 = threading.Thread(target=download_file, args=("Video",))
+t3 = threading.Thread(target=download_file, args=("PDF",))
+
+
+t1.start()
+t2.start()
+t3.start()
+
+
+t1.join()
+t2.join()
+t3.join()
+
+print("All downloads completed")
+
+
+#main thread and child threads:
+# Whenever you run a Python program, Python starts with one main thread.
+# When you create additional threads, they are often called child threads.
+
 
