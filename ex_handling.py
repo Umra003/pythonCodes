@@ -2,6 +2,12 @@
 # Exception handling is a mechanism in Python used to detect and handle runtime errors 
 # so that a program can execute without terminating unexpectedly.
 #syntax,runtime and logical errors are the three types of errors in python
+
+# try:
+# Code that might generate an exception
+# except:
+# Code that handles the exception.
+
 #Exception	Explanation	Example
 # ZeroDivisionError	Division by zero	10 / 0
 # ValueError	Correct type but invalid value	int("hello")
