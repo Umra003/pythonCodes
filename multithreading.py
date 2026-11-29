@@ -32,7 +32,7 @@ task3()
 
 #using multithreading, we can run these tasks concurrently, 
 #  which can significantly reduce the total execution time.
-import threading
+import threading  #This module provides functions and classes to create and manage threads.
 import time
 def task1():
     print("using multithreading Task 1 started")
@@ -49,13 +49,14 @@ def task3():
     time.sleep(2)
     print("task3 completed")
 
-t1=threading.Thread(target=task1)
+t1=threading.Thread(target=task1) #t1,t2,t3 are thread objects created using the threading.
 t2=threading.Thread(target=task2)
-t3=threading.Thread(target=task3)
+t3=threading.Thread(target=task3)  #threading.Thread creates a new thread.target specifies which function the thread should execute.
 t1.start()
 t2.start()
 t3.start()
 t1.join()
 t2.join()
 t3.join()
+# Total time = Approximately 2 seconds (rather than 6 seconds).The tasks don't have to wait for one another to finish.
 
