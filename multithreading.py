@@ -28,3 +28,34 @@ task1()
 task2()
 task3()
 # Total time = Approximately 6 seconds.
+
+
+#using multithreading, we can run these tasks concurrently, 
+#  which can significantly reduce the total execution time.
+import threading
+import time
+def task1():
+    print("using multithreading Task 1 started")
+    time.sleep(2)
+    print("task1 completed")
+
+def task2():
+    print("using multithreading Task 2 started")
+    time.sleep(2)
+    print("task2 completed")
+
+def task3():
+    print("using multithreading Task 3 started")
+    time.sleep(2)
+    print("task3 completed")
+
+t1=threading.Thread(target=task1)
+t2=threading.Thread(target=task2)
+t3=threading.Thread(target=task3)
+t1.start()
+t2.start()
+t3.start()
+t1.join()
+t2.join()
+t3.join()
+
