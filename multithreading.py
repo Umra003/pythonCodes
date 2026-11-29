@@ -94,5 +94,21 @@ print("All downloads completed")
 #main thread and child threads:
 # Whenever you run a Python program, Python starts with one main thread.
 # When you create additional threads, they are often called child threads.
+import threading
 
+def task():
+    print("Child thread is running")
+
+print("Main thread started")
+
+t1 = threading.Thread(target=task)
+
+t1.start()
+
+t1.join()
+
+print("Main thread finished")
+#Main thread executes the main program.
+# Child thread executes the task() function.
+# Main thread waits for the child thread because of join().
 
