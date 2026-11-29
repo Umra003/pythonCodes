@@ -33,8 +33,8 @@ async def task1():
 async def task2():
     print("Task 2 started")
     await asyncio.sleep(2)
-    print("Task 2 completed")
-
+    print("Task 2 completed")#time.sleep() blocks the thread. Nothing else on that thread can run during that sleep.
+                            # asyncio.sleep() pauses the current asynchronous task and allows other tasks to run.
 async def main():
     await asyncio.gather(task1(), task2())
 
@@ -49,6 +49,7 @@ asyncio.run(main())   #await main() is used in jupyter notebook instead of async
 #with gather():
 # async def main():
     # await asyncio.gather(task1(), task2())
+#A coroutine is a special function created using async def that can pause its execution and resume later.
 
 
 #using create_task() to run multiple tasks concurrently:
@@ -66,7 +67,8 @@ async def task2():
 async def main():
 
     t1 = asyncio.create_task(task1())
-    t2 = asyncio.create_task(task2())u
+    t2 = asyncio.create_task(task2())
+    print("Tasks started concurrently.")
 
     await t1
     await t2
