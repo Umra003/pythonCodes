@@ -109,7 +109,7 @@ class Dog(Animal):
 class Cat(Animal):
 
     def sound(self):
-        print("Cat meows")
+        print("Cat meows")  #same methoad name as parent class method name but different data within it.
 
 
 a = Animal()
@@ -119,3 +119,86 @@ c = Cat()
 # a.sound()
 d.sound()
 c.sound()
+
+
+#types of inheritance:
+# 1.Single inheritance:One child class inherits from one parent class.
+# 2.Multiple inheritance:One child inherits from two or more parent classes.
+class Father:
+
+    def skills(self):
+        print("Father: Driving")
+
+
+class Mother:
+
+    def talent(self):
+        print("Mother: Singing")
+
+
+class Child(Father, Mother):
+    def tolent(self):
+        print("Child:sleeping")
+c = Child()
+
+c.skills()
+c.talent()
+c.tolent()
+
+
+# Multilevel inheritance:Inheritance takes place across multiple levels.
+class Grandparent: #parent class
+
+    def house(self):
+        print("Grandparent has a house")
+
+
+class Parent(Grandparent): #child class
+
+    def car(self):
+        print("Parent has a car")
+
+
+class Child(Parent): #another child class derived from child class
+
+    def bike(self):
+        print("Child has a bike")
+
+
+c = Child()
+
+c.house()
+c.car()
+c.bike()
+
+
+# Hierarchical inheritance:Multiple child classes inherit from the same parent class.
+class Animal:
+
+    def eat(self):
+        print("Eating")
+
+
+class Dog(Animal):
+
+    def bark(self):
+        print("Barking")
+
+
+class Cat(Animal):
+
+    def meow(self):
+        print("Meowing")
+
+
+d = Dog()
+c = Cat()
+
+d.eat()
+d.bark()
+
+c.eat()
+c.meow()
+
+
+
