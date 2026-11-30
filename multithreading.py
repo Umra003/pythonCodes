@@ -10,7 +10,7 @@ import time
 
 def task1():
     print("Task 1 started")
-    time.sleep(2)   #t tells Python to pause the current thread for 2 seconds.
+    time.sleep(2)   # tells Python to pause the current thread for 2 seconds.
     print("Task 1 completed")
 
 def task2():
