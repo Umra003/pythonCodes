@@ -10,4 +10,4 @@ college = "IMCC"
 year = 2026
 
 def greet():
-    print("Welcome to Python")
+    return "Welcome to Python"
