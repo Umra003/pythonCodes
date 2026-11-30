@@ -45,6 +45,19 @@ l2=["umra", "bushra", "tapsira"]
 r.shuffle(l2)
 print(l2)
 
+# The datetime module is used to work with dates and times.
+# import datetime
+# date.today():Returns the current date.
+# Returns the current date and time.
+import datetime as dt
+print(dt.date.today())
+print(dt.datetime.today())
+print(dt.datetime.now())
+# strftime():Converts a date or time into a formatted string.
+current=dt.date.today()
+print(current.strftime(" %d-%m-%Y"))
+
+
 
 
 
