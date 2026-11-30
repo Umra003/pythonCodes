@@ -201,4 +201,60 @@ c.eat()
 c.meow()
 
 
+# Hybrid inheritance:A combination of multiple inheritance structures.
+class A:
+    def show(self):
+        print("Class A")
+class B(A):
+    pass
+class C(A):
+    pass
+class D(B, C):
+    pass
+obj = D()
+obj.show()
 
+
+
+
+# Method Resolution Order (MRO)
+# This is especially important in multiple and hybrid inheritance.
+# Suppose two parent classes have a method with the same name.
+# Which method should the child execute?
+# Python uses Method Resolution Order (MRO) to decide the order in which classes are searched.
+class A:
+
+    def show(self):
+        print("Class A")
+
+
+class B:
+
+    def show(self):
+        print("Class B")
+
+
+class C(A, B):
+    pass
+obj = C()
+obj.show()  #output: Class A  ->class C(A, B):Python checks C first, then A, then B, following its MRO.
+
+class Vehicle:
+    def start(self):
+        print("Vehicle starts")
+
+
+class Car(Vehicle):
+    def start(self):
+        print("Car starts")
+
+
+class ElectricCar(Car,Vehicle):
+    pass
+
+
+obj = ElectricCar()
+
+obj.start()
+
+# print(ElectricCar.mro())
