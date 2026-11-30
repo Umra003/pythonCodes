@@ -9,8 +9,8 @@
 # __init__.py is a special file that we can put inside this folder to 
 # initialize the package and control what happens when it is imported.
 import calculator
-
-from calculator.add import addition
+#from package_name . module_nm import function_nm
+from calculator.add import addition 
 from calculator.subtract import subtraction
 
 print(addition(10, 5))
