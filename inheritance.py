@@ -12,6 +12,7 @@ class Child(Parent):
 c=Child()
 print(c)
 
+#another example:
 class Animal:
 
     def eat(self):
@@ -32,3 +33,89 @@ d1 = Dog()
 d1.eat()
 d1.sleep()
 d1.bark()
+
+
+#using __init__ constructor:
+class Person:
+
+    def __init__(self, name):
+        self.name = name
+
+    def display(self):
+        print("Name:", self.name)
+
+class Student(Person):
+    print("this is student class derived from person class")
+s1 = Student("Mubbo")
+s1.display()
+
+
+# What happens when both parent and child have constructors?
+# class Person:
+
+#     def __init__(self, name):
+#         self.name = name
+
+
+# class Student(Person):
+
+#     def __init__(self, name, rollno):
+#         self.rollno = rollno
+
+
+# s1 = Student("Rahul", 101)
+
+# print(s1.name)
+# print(s1.rollno)
+# it raises an AttributeError
+# Why?
+# Because Student has its own constructor.
+# When we create a Student object, Python calls the Student constructor instead of automatically calling the Person constructor.
+# The Student constructor initializes only rollno, not name.
+# Therefore, s1.name doesn't exist.
+# We need to understand super() to solve this.
+# super() is used to access methods of the parent class from the child class.
+
+class parent:
+    def __init__(self,name): #parent class constructor
+        self.name=name
+    def display(self):
+        print("name:",self.name)
+class child(parent):
+    def __init__(self,name,age):  #child class constructor
+        super().__init__(name) #super()
+        self.age=age
+    def show(self):
+        print("age:",self.age)
+
+c=child("Umra",22)
+c.display()
+c.show()
+
+
+# Method overriding occurs when a child class provides its own implementation of a method that is already defined in its parent class.
+class Animal:
+
+    def sound(self):
+        print("Animal makes a sound")
+
+
+class Dog(Animal):
+
+    def sound(self): #same methoad name as parent class method name but different data within it.
+        print("Dog barks")
+
+
+class Cat(Animal):
+
+    def sound(self):
+        print("Cat meows")
+
+
+a = Animal()
+d = Dog()
+c = Cat()
+
+# a.sound()
+d.sound()
+c.sound()
