@@ -12,7 +12,7 @@
 # A constructor is a special method that gets called automatically when an object is created.
 # In Python, the constructor commonly used is:# __init__().
 # self means the current object.eg:
-# self.name:	Attribute stored in the object
+# self.name:	Attribute stored in the object.
 # name:	Value received as an argument
 # A getter is used to get or read the value of an attribute.(A getter is a method that returns the value of a private variable.)
 # A setter is used to change or update the value of an attribute.(A setter is a method that changes the value of a private variable.)
@@ -43,6 +43,7 @@ class Employee:
 
 emp=Employee("Rahul",30000)
 emp.get_name()
+emp.get_salary()
 emp.set_salary(40000)
 emp.get_salary()
 

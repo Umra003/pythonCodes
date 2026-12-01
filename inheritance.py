@@ -102,7 +102,7 @@ class Animal:
 
 class Dog(Animal):
 
-    def sound(self): #same methoad name as parent class method name but different data within it.
+    def sound(self): #same method name as parent class method name but different data within it.
         print("Dog barks")
 
 
@@ -235,7 +235,7 @@ class B:
 
 
 class C(A, B):
-    pass
+    passx
 obj = C()
 obj.show()  #output: Class A  ->class C(A, B):Python checks C first, then A, then B, following its MRO.
 
