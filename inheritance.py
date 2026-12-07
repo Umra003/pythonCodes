@@ -235,7 +235,7 @@ class B:
 
 
 class C(A, B):
-    passx
+    pass
 obj = C()
 obj.show()  #output: Class A  ->class C(A, B):Python checks C first, then A, then B, following its MRO.
 

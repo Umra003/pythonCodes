@@ -36,7 +36,7 @@ class Book:
         return self.pages - other.pages
 
 
-b1 = Book(100)
+b1 = Book(500)
 b2 = Book(200)
 
 print(b1 - b2)

@@ -51,7 +51,6 @@ asyncio.run(main())   #await main() is used in jupyter notebook instead of async
     # await asyncio.gather(task1(), task2())
 #A coroutine is a special function created using async def that can pause its execution and resume later.
 
-
 #using create_task() to run multiple tasks concurrently:
 import asyncio
 async def task1():
