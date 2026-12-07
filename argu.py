@@ -10,6 +10,7 @@ print(get_max(2,6,4,88,29,99))
 print(get_max('Bushra','Ariz','Mubina'))
 
 
+
 def get_max(*num):
     if len(num) == 0:
         return None
