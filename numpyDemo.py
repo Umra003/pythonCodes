@@ -16,3 +16,13 @@ print("one dimensional array:", a)
 b = np.array([[1, 2, 3],
               [4, 5, 6]])
 print("two dimensional array:", b)
+
+
+# Three-Dimensional Array (3D)
+# A 3D array contains multiple 2D arrays.
+a = np.array([
+    [[1, 2], [3, 4]],
+    [[5, 6], [7, 8]]
+])
+
+print("three dimensional array:", a)
