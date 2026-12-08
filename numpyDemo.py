@@ -4,9 +4,15 @@
 # array is a collection of elements stored together.
 # One-Dimensional Array (1D)
 # An array containing elements in a single row.
-# import numpy as np
+import numpy as np
 
-# a = np.array([10, 20, 30, 40])
+a = np.array([10, 20, 30, 40])
 
-# print("one dimensional array:", a)
+print("one dimensional array:", a)
 
+# Two-Dimensional Array (2D)
+# An array containing rows and columns.
+
+b = np.array([[1, 2, 3],
+              [4, 5, 6]])
+print("two dimensional array:", b)
