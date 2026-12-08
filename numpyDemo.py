@@ -26,3 +26,35 @@ a = np.array([
 ])
 
 print("three dimensional array:", a)
+
+
+# Important NumPy Array Attributes
+# Attributes give us information about an array.
+import numpy as np
+
+a = np.array([
+    [10, 20, 30],
+    [40, 50, 60]
+])
+
+print("two dimensional array:", a)
+print("number of dimensions:", a.ndim)
+print("shape of the array:", a.shape)
+print("total number of elements:", a.size)
+print("data type of the elements:", a.dtype)
+
+
+# NumPy provides different methods to create arrays.
+# np.array():Creates an array from a list.
+a = np.array([1, 2, 3, 4])
+print("one dimensional array:", a)
+
+# np.zeros(): Creates an array filled with zeros.
+a = np.zeros(5)
+print("array filled with zeros(one dimension):", a)
+b = np.zeros((3, 4))
+print("array filled with zeros:", b)
+
+# np.ones(): Creates an array filled with ones.
+c = np.ones((2, 3))
+print("array filled with ones:", c)
