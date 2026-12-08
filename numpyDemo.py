@@ -67,3 +67,11 @@ print("array with numbers in a range:", d)
 # np.linspace():Creates equally spaced numbers between two values.
 e = np.linspace(0, 10, 3)  #start, stop, num
 print("array with equally spaced numbers:", e)
+
+
+# Array Indexing:Indexing means accessing a particular element from an array.
+a = np.array([10, 20, 30, 40, 50])
+print("Element at index 0:", a[0])
+print("Element at index 2:", a[2])
+print("Element at index 4:", a[4])
+print("Last element:", a[-1])
