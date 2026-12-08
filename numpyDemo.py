@@ -58,3 +58,12 @@ print("array filled with zeros:", b)
 # np.ones(): Creates an array filled with ones.
 c = np.ones((2, 3))
 print("array filled with ones:", c)
+
+# np.arange(): Creates numbers within a given range.
+d = np.arange(0, 10, 2)  #start, stop, step
+print("array with numbers in a range:", d)
+
+
+# np.linspace():Creates equally spaced numbers between two values.
+e = np.linspace(0, 10, 3)  #start, stop, num
+print("array with equally spaced numbers:", e)
