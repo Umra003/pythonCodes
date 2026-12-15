@@ -5,8 +5,8 @@
 # One-Dimensional Array (1D)
 # An array containing elements in a single row.
 
-import numpy as np
 
+import numpy as np
 a = np.array([10, 20, 30, 40])
 
 print("one dimensional array:", a)
