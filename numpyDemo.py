@@ -37,7 +37,6 @@ a = np.array([
     [10, 20, 30],
     [40, 50, 60]
 ])
-
 print("two dimensional array:", a)
 print("number of dimensions:", a.ndim)
 print("shape of the array:", a.shape)
