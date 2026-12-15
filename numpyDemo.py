@@ -77,6 +77,7 @@ print("Element at index 4:", a[4])
 print("Last element:", a[-1])
 
 
+
 # Array Slicing: Slicing means extracting a portion of an array.
 a = np.array([10, 20, 30, 40, 50])
 
