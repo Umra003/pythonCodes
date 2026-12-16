@@ -42,3 +42,19 @@ print(marks.loc[["Asha", "Meera"]])
 # It accesses elements using their numerical positions.
 print(marks.iloc[0])# prints the value at index position 0.
 # loc uses labels, whereas iloc uses positions.
+
+# Slicing a Series
+# Slicing means extracting a portion of the data.
+marks = pd.Series([85, 72, 91, 65, 78])
+print(marks[1:4]) # prints values from index 1 to 3.
+print(marks.iloc[1:4]) # prints values from index position 1 to 3.
+print(marks.loc[0:3]) # prints values from index label 0 to 3.
+
+# Performing mathematical operations on Series
+marks = pd.Series([85, 72, 91, 65, 78])
+print("Sum:", marks.sum()) # prints the sum of all values.
+print("Mean:", marks.mean()) # prints the mean of all values.
+print("Standard Deviation:", marks.std()) # prints the standard deviation of all values.
+print("Values + 5:", marks + 5) # adds 5 to each value in the Series.
+print("Values * 2:", marks * 2) # multiplies each value in the Series by 2.
+#this is called vectorization, which allows us to perform operations on entire arrays or Series without the need for explicit loops.
