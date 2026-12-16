@@ -57,4 +57,9 @@ print("Mean:", marks.mean()) # prints the mean of all values.
 print("Standard Deviation:", marks.std()) # prints the standard deviation of all values.
 print("Values + 5:", marks + 5) # adds 5 to each value in the Series.
 print("Values * 2:", marks * 2) # multiplies each value in the Series by 2.
+print("Maximum Value:", marks.max()) # prints the maximum value in the Series.
+print("Minimum Value:", marks.min()) # prints the minimum value in the Series.
+print("Values greater than 80:", marks[marks > 80]) # prints values greater than 80.
+print("Unique Values:", marks.unique()) # prints the unique values in the Series.
+print("Number of Unique Values:", marks.nunique()) # prints the number of unique values in the Series.
 #this is called vectorization, which allows us to perform operations on entire arrays or Series without the need for explicit loops.
