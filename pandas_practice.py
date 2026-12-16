@@ -35,3 +35,10 @@ marks = pd.Series(
 
 print(marks.loc["Meera"])
 print(marks.loc[["Asha", "Meera"]])
+
+
+# B. Accessing using positions – iloc
+# iloc stands for integer location.
+# It accesses elements using their numerical positions.
+print(marks.iloc[0])# prints the value at index position 0.
+# loc uses labels, whereas iloc uses positions.
