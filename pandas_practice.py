@@ -63,3 +63,64 @@ print("Values greater than 80:", marks[marks > 80]) # prints values greater than
 print("Unique Values:", marks.unique()) # prints the unique values in the Series.
 print("Number of Unique Values:", marks.nunique()) # prints the number of unique values in the Series.
 #this is called vectorization, which allows us to perform operations on entire arrays or Series without the need for explicit loops.
+
+# Adding custom names to a Series
+marks = pd.Series(
+    [85, 72, 91, 65],
+    index=["Asha", "Ravi", "Meera", "Arjun"],
+    name="Marks"
+)
+print(marks)
+# name="Marks" gives a name to the entire Series.
+# This is useful when Series objects are converted into DataFrames or used in larger datasets.
+
+
+# Changing the data type using astype()
+marks = pd.Series(["85", "72", "91"])
+print("Original Data Type:", marks.dtype) # prints the original data type.
+marks = marks.astype(int) # converts the data type to integer.
+print("Converted Data Type:", marks.dtype) # prints the converted data type.
+
+
+import pandas as pd
+
+marks = pd.Series(
+    [85, 72, 91, 65, 78],
+    index=["Asha", "Ravi", "Meera", "Arjun", "Priya"],
+    name="Marks"
+)
+
+print("Student Marks:")
+print(marks)
+
+print("\nAverage Marks:")
+print(marks.mean())
+
+print("\nHighest Marks:")
+print(marks.max())
+
+print("\nStudents scoring above 80:")
+print(marks[marks > 80])
+
+print("\nMarks in ascending order:")
+print(marks.sort_values())
+
+
+# : A DataFrame is a two-dimensional, size-mutable, labeled data structure with rows and columns. It can contain different data types in different columns.
+# A Series represents a single column, whereas a DataFrame represents an entire table.
+# Created using pd.DataFrame()
+# Creating a DataFrame using a Dictionary
+import pandas as pd
+
+data = {
+    "Name": ["Asha", "Ravi", "Meera", "Arjun"],
+    "Age": [20, 21, 19, 20],
+    "Marks": [85, 72, 91, 65],
+    "City": ["Pune", "Mumbai", "Delhi", "Pune"]
+}
+
+df = pd.DataFrame(data)
+
+print(df)
+# Each key represents a column name.
+# Each list represents the values that will be stored in that column.
