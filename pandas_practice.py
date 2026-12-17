@@ -106,7 +106,8 @@ print("\nMarks in ascending order:")
 print(marks.sort_values())
 
 
-# : A DataFrame is a two-dimensional, size-mutable, labeled data structure with rows and columns. It can contain different data types in different columns.
+# : A DataFrame is a two-dimensional, size-mutable, labeled data structure with rows and columns.
+#  It can contain different data types in different columns.
 # A Series represents a single column, whereas a DataFrame represents an entire table.
 # Created using pd.DataFrame()
 # Creating a DataFrame using a Dictionary
@@ -124,3 +125,31 @@ df = pd.DataFrame(data)
 print(df)
 # Each key represents a column name.
 # Each list represents the values that will be stored in that column.
+
+# Creating a DataFrame using a List of Lists
+import pandas as pd
+
+data = [
+    ["Asha", 20, 85],
+    ["Ravi", 21, 72],
+    ["Meera", 19, 91],
+    ["Arjun", 20, 65]
+]
+
+df = pd.DataFrame(data)
+
+print(df)
+
+
+# Creating a DataFrame using a List of Dictionaries
+import pandas as pd
+
+data = [
+    {"Name": "Asha", "Age": 20, "Marks": 85},
+    {"Name": "Ravi", "Age": 21, "Marks": 72},
+    {"Name": "Meera", "Age": 19, "Marks": 91}
+]
+
+df = pd.DataFrame(data)
+
+print(df)
