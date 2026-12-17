@@ -39,6 +39,7 @@ subjects = ["Python", "Java", "DBMS", "DSA", "Maths"]
 
 marks = [85, 75, 90, 80, 95]
 
-plt.plot(subjects, marks)
+plt.plot(subjects, marks)  #plot() creates a line graph.
 
 plt.show()
+
