@@ -100,3 +100,36 @@ plt.show()
 
 
 # A bar chart is a graph that uses rectangular bars to compare different categories of data.
+import matplotlib.pyplot as plt
+
+students = ["Asha", "Ravi", "Meera", "Rahul", "Priya"]
+marks = [85, 72, 91, 65, 95]
+
+plt.bar(students, marks,
+        color="skyblue",
+        edgecolor="black",
+        linewidth=1.5,
+        width=0.6)
+
+plt.title("Student Performance")
+plt.xlabel("Students")
+plt.ylabel("Marks")
+
+plt.grid(axis="y", alpha=0.4)
+
+plt.show()
+
+
+# plt.barh() The h stands for horizontal.
+import matplotlib.pyplot as plt
+
+students = ["Asha", "Ravi", "Meera", "Rahul", "Priya"]
+marks = [85, 72, 91, 65, 95]
+
+plt.barh(students, marks, color="lightgreen")
+
+plt.title("Student Performance")
+plt.xlabel("Marks")
+plt.ylabel("Students")
+
+plt.show()
