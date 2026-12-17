@@ -33,5 +33,116 @@ result = re.findall("Python", text)
 print(result)
 
 text = "I have 10 apples, 20 mangoes and 30 bananas"
-result = re.findall("[0-9]+", text)
+result = re.findall("[0-9]+", text) #Match any digit from 0 to 9.
 print(result)
+
+# re.finditer() This is similar to findall(), but it returns match objects one by one through an iterator.
+text = "I love Python. Python is powerful. Python is easy."
+result = re.finditer("Python", text)
+for match in result:
+    print(match)
+
+text = "I have 10 apples and 20 mangoes"
+result = re.finditer("[0-9]+", text) #Match any digit from 0 to 9.
+for match in result:
+    print(match.group())
+
+# Negation: [^ ] The ^ symbol inside square brackets means NOT.
+text = "Hello123"
+result = re.findall("[^0-9]", text) #[^0-9] means anything except digits.
+print(result)
+
+# Important shorthand characters:
+# Pattern	Meaning	Equivalent
+# \d	Any digit	[0-9]
+# \D	Any non-digit	[^0-9]
+# \w	Word character	Letters, digits, underscore
+# \W	Non-word character	Anything except \w
+# \s	Whitespace	Space, tab, newline
+# \S	Non-whitespace	Anything except whitespace
+
+# The r tells Python to treat backslashes as literal characters rather than interpreting them as Python escape sequences.
+text = "My age is 21"
+result = re.findall(r"\d", text)
+print(result)
+
+text = "Python123"
+result = re.findall(r"\D", text)
+print(result)
+
+text = "Hello_123!"
+result = re.findall(r"\w", text)
+print(result)
+
+text = "Hello Python World"
+result = re.findall(r"\s", text)
+print(result)
+
+text = "Hello Python"
+result = re.findall(r"\S", text)
+print(result)
+
+# Anchors – Start and end of a stringAnchors are used when you want to check the position of a pattern.
+# ^	Beginning of a string
+# $	End of a string
+# Special symbols: Dot, pipe and escape character
+# A. Dot . – Any character
+# A dot matches almost any single character except a newline by default.
+text = "cat cot cut"
+result = re.findall("c.t", text)#- First character must be c.Second character can be anything except a newline.Third character must be t.
+print(result)
+
+
+# Pipe | – OR operator:It allows us to search for one pattern OR another.
+text = "I love Python and Java"
+result = re.findall("Python|Java", text)
+print(result)
+
+# Backslash \ – Escape character
+# Pattern	Meaning
+# \.	Actual full stop
+# \*	Actual asterisk
+# \+	Actual plus sign
+# \?	Actual question mark
+# \\	Actual backslash
+
+# Quantifiers – How many times should a pattern repeat?
+# Symbol	Meaning
+# *	Zero or more repetitions
+# +	One or more repetitions
+# ?	Zero or one repetition
+# {n}	Exactly n repetitions
+# {n,}	At least n repetitions
+# {n,m}	Between n and m repetitions
+
+import re
+
+text = "Name: Asha123, Age: 21, Email: asha@gmail.com, Marks: 85.5"
+
+# 1. Extract the name (letters only)
+name = re.search(r"[A-Za-z]+", text)
+
+# 2. Extract the age
+age = re.search(r"Age:\s*(\d+)", text)
+
+# 3. Extract the email
+email = re.search(r"[\w.-]+@[\w.-]+\.[A-Za-z]{2,}", text)
+
+# 4. Extract the marks
+marks = re.search(r"Marks:\s*(\d+\.\d+)", text)
+
+# 5. Find all digits
+digits = re.findall(r"\d", text)
+
+# 6. Replace special characters with spaces
+cleaned = re.sub(r"[^A-Za-z0-9@. ]", " ", text)
+
+# 7. Remove extra spaces
+cleaned = re.sub(r"\s+", " ", cleaned).strip()
+
+print("Name:", name.group())
+print("Age:", age.group(1))
+print("Email:", email.group())
+print("Marks:", marks.group(1))
+print("All Digits:", digits)
+print("Cleaned Text:", cleaned)
