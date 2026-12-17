@@ -35,11 +35,68 @@ import matplotlib.pyplot as plt
 # 9. Grid
 # Grid lines make it easier to read values from a graph.
 
+# subjects = ["Python", "Java", "DBMS", "DSA", "Maths"]
+
+# marks = [85, 75, 90, 80, 95]
+
+# plt.plot(subjects, marks)  #plot() creates a line graph.
+
+# plt.show()
+
+
+
+
 subjects = ["Python", "Java", "DBMS", "DSA", "Maths"]
 
 marks = [85, 75, 90, 80, 95]
 
-plt.plot(subjects, marks)  #plot() creates a line graph.
+plt.plot(
+    subjects,
+    marks,
+    color="blue",
+    marker="o",
+    linestyle="--",
+    linewidth=2,
+    label="Student 1"
+)
+
+plt.title("Student Performance Analysis")
+
+plt.xlabel("Subjects")
+
+plt.ylabel("Marks")
+
+plt.grid(True)
+
+plt.legend()
 
 plt.show()
 
+
+
+import matplotlib.pyplot as plt
+
+subjects = ["Python", "Java", "DBMS", "DSA", "Maths"]
+
+student_a = [85, 75, 90, 80, 95]
+
+student_b = [70, 80, 85, 75, 90]
+
+plt.plot(subjects, student_a, marker="o", label="Student A")
+
+plt.plot(subjects, student_b, marker="s", label="Student B")
+
+plt.title("Student Performance Comparison")
+
+plt.xlabel("Subjects")
+
+plt.ylabel("Marks")
+
+plt.legend()
+
+plt.grid(True)
+
+plt.show()
+
+
+# A bar chart is a graph that uses rectangular bars to compare different categories of data.
