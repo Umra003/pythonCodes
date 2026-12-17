@@ -133,3 +133,34 @@ plt.xlabel("Marks")
 plt.ylabel("Students")
 
 plt.show()
+
+# A pie chart is a circular graph divided into different slices. 
+# Each slice represents a category's proportion or percentage of the total.
+# Matplotlib provides the plt.pie() function.
+# labelsUsed to display the names of each slice.
+# autopct This is one of the most important parameters.It displays the percentage of each slice automatically.
+# eg:%1.1f%%
+# explode This parameter separates one or more slices from the pie chart.
+import matplotlib.pyplot as plt
+
+categories = ["Food", "Rent", "Travel", "Shopping", "Others"]
+
+expenses = [6000, 8000, 2000, 3000, 1000]
+
+colors = ["red", "blue", "green", "orange", "purple"]
+
+explode = [0, 0.1, 0, 0, 0]
+
+plt.pie(
+    expenses,
+    labels=categories,
+    colors=colors,
+    autopct="%1.1f%%",
+    explode=explode,
+    startangle=90,
+    shadow=True
+)
+
+plt.title("Monthly Expense Distribution")
+
+plt.show()
