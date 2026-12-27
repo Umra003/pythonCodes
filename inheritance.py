@@ -12,7 +12,8 @@ class Child(Parent):
 c=Child()
 print(c)
 
-#another example:
+
+
 class Animal:
 
     def eat(self):
@@ -226,7 +227,6 @@ class A:
 
     def show(self):
         print("Class A")
-
 
 class B:
 
