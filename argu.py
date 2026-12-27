@@ -1,41 +1,30 @@
-def get_max(*num):
-    if len(num)==0:
-        return None
-    max_num=num[0]
-    for n in num:
-        if n > max_num:
-            max_num=n
-    return max_num
-print(get_max(2,6,4,88,29,99))
-print(get_max('Bushra','Ariz','Mubina'))
+def add(*args): #tuples are immutable, so we use *args to pass a variable number of arguments to a function. It allows us to pass any number of positional arguments to the function.
+    total = 0
+
+    for i in args:
+        total = total + i
+
+    print("Total:", total)
+
+
+add(10, 20)
+add(10, 20, 30)
+add(10, 20, 30, 40, 50)
+
+
+def student(name,age,city): #keyword arguments-dictionary.
+    print(name)
+    print(age)
+    print(city)
+
+student(name="Umra", age=21, city="Pune")
 
 
 
-def get_max(*num):
-    if len(num) == 0:
-        return None
+def student(**kwargs):
 
-    max_num = num[0]
+    for key, value in kwargs.items():
+        print(key, ":", value)
 
-    for n in num:
-        if len(n) > len(max_num):
-            max_num = n
 
-    return max_num
-
-print(get_max('Bushra', 'Ariz', 'Mubina'))
-print(get_max('Apple', 'Watermelon', 'Kiwi'))
-#
-# LEGB rule: Local, Enclosing, Global, Built-in
-x = 100  # Global
-
-def outer():
-    x = 50  # Enclosing
-
-    def inner():
-        x = 10  # Local
-        print(x)
-
-    inner()
-
-outer()
+student(name="Rahul", age=21, city="Pune", clg="IMCC")

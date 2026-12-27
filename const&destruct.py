@@ -42,7 +42,7 @@ class BankAccount:
 
 
 a1 = BankAccount("Umra", 101, 5000)
-a2 = BankAccount("Ayesha", 102, 10000)
+a2 = BankAccount("Bushra", 102, 10000)
 
 a1.display()
 
@@ -53,11 +53,6 @@ a2.display()
 
 #note:Python does not support multiple __init__() methods through traditional constructor overloading. 
 # If you define __init__() twice in the same class, the second definition replaces the first. You can use default arguments to achieve similar flexibility.
-
-
-
-
-
 
 
 
