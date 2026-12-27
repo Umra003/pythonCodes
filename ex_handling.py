@@ -162,3 +162,27 @@ except InvalidAmountError as e:
 
 except InsufficientBalanceError as e:
     print("Transaction Failed:", e)
+
+
+
+try:
+    name = input("Enter student name: ")
+
+    if not name.isalpha():
+        raise ValueError("Name should contain alphabets only")
+
+    age = input("Enter student age: ")
+
+    if not age.isdigit():
+        raise ValueError("Age should contain digits only")
+
+    age = int(age)
+
+    print("Student Name:", name)
+    print("Student Age:", age)
+
+except ValueError as e:
+    print("Error:", e)
+
+finally:
+    print("Program completed")
