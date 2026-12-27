@@ -112,3 +112,37 @@ print("Main thread finished")
 # Child thread executes the task() function.
 # Main thread waits for the child thread because of join().
 
+
+#concept of lock in multithreading:
+# A lock is a synchronization mechanism that allows only one thread to access a shared resource at a time. 
+# It prevents race conditions and ensures data integrity when multiple threads are trying to modify the same resource.
+#(A lock allows only one thread at a time to access a protected section of code.)
+# lock = threading.Lock()
+import threading
+
+balance = 1000
+
+lock = threading.Lock()
+
+def withdraw():
+    global balance
+
+    with lock:
+        if balance >= 500:
+            balance = balance - 500
+            print("Remaining balance:", balance)
+        else:
+            print("Insufficient balance")
+
+t1 = threading.Thread(target=withdraw)
+t2 = threading.Thread(target=withdraw)
+
+t1.start()
+t2.start()
+
+t1.join()
+t2.join()
+
+print("Final balance:", balance)
+
+
